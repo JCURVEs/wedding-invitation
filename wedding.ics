@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//JH HJ//Wedding Invitation//KO
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:jaehee-hyojin-20270220@m.invitation
+DTSTAMP:20261201T115650Z
+DTSTART:20270220T033000Z
+SUMMARY:조재희 신효진 결혼식
+LOCATION:세인트 메리엘 2층 세인트홀\, 서울특별시 강남구 
+ 논현로 79길 72
+DESCRIPTION:2027년 2월 20일 토요일 낮 12시 30분\n네이버지도: 
+ https://map.naver.com/p/entry/place/1183188909
+URL:https://map.naver.com/p/entry/place/1183188909
+END:VEVENT
+END:VCALENDAR
